@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms rdl_marketing_reentrancy_blocked
+#print axioms rdl_marketing_underpaid_rejected
+#print axioms rdl_marketing_zero_owner_rejected
+#print axioms rdl_marketing_mint_preserves_cap
+#print axioms rdl_marketing_mint_conserves_supply_diff
+end LeanVerify
